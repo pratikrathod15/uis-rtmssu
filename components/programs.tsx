@@ -6,18 +6,22 @@ export default function Programs() {
     {
       title: 'School of Science Engineering & Technology Skills',
       image: '/school1.png',
+      slug: 'engineering',
     },
     {
       title: 'School of Management & Commerce Skills',
       image: '/school2.png',
+      slug: 'management',
     },
     {
       title: 'School of Humanities Skills',
       image: '/school3.png',
+      slug: 'humanities',
     },
     {
       title: 'Design & Creative Skills',
       image: '/school4.png',
+      slug: 'design',
     },
   ]
 
@@ -34,29 +38,32 @@ export default function Programs() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {skillSchools.map((school, index) => (
-            <div
-              key={index}
-              className="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden group cursor-pointer"
+          {skillSchools.map((school) => (
+            <Link
+              key={school.slug}
+              href={`/skill-schools/${school.slug}`}
+              className="block"
             >
-              {/* IMAGE */}
-              <img
-                src={school.image}
-                alt={school.title}
-                className="w-full h-48 object-cover group-hover:scale-105 transition"
-              />
+              <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition text-center cursor-pointer h-64 flex flex-col justify-between">
 
-              {/* TITLE BELOW */}
-              <div className="p-4 text-center">
-                <h3 className="text-sm font-semibold text-gray-800">
+                {/* IMAGE */}
+                <img
+                  src={school.image}
+                  alt={school.title}
+                  className="mx-auto h-24 object-contain"
+                />
+
+                {/* TITLE */}
+                <h3 className="text-sm font-medium text-gray-800 mt-4">
                   {school.title}
                 </h3>
+
               </div>
-            </div>
+            </Link>
           ))}
         </div>
 
-        
+
       </div>
     </section>
   )

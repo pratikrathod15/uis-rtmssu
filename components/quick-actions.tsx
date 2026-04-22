@@ -34,7 +34,7 @@ export default function QuickActions() {
             const Icon = action.icon
             return (
               <Link key={action.title} href={action.href}>
-                <div className="bg-card rounded-xl p-6 shadow-md hover:shadow-lg transition-all cursor-pointer border border-border hover:border-accent/50">
+                <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition h-40 flex flex-col justify-between">
                   <Icon className={`${action.color} mb-4`} size={32} />
                   <h3 className="text-lg font-semibold text-foreground mb-2">
                     {action.title}

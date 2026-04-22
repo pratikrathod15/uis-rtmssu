@@ -3,7 +3,7 @@ import Hero from '@/components/hero'
 import QuickActions from '@/components/quick-actions'
 import Welcome from '@/components/welcome'
 import Programs from '@/components/programs'
-import SkillSchools from '@/components/skill-schools'
+
 import WhyChoose from '@/components/why-choose'
 import Banner from '@/components/banner'
 import StudentCorner from '@/components/student-corner'
@@ -17,7 +17,7 @@ export default function Home() {
       <QuickActions />
       <Welcome />
       <Programs />
-      <SkillSchools />
+
       <WhyChoose />
       <Banner />
       <StudentCorner />

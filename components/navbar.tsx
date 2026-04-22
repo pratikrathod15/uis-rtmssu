@@ -60,11 +60,11 @@ const navItems: NavItem[] = [
   {
     label: 'Centres',
     submenu: [
-      { label: 'Centre 1', href: '/centre-1' },
-      { label: 'Centre 2', href: '/centre-2' },
-      { label: 'Centre 3', href: '/centre-3' },
-      { label: 'Centre 4', href: '/centre-4' },
-      { label: 'Centre 5', href: '/centre-5' },
+      { label: 'Pune', href: '/centres/pune' },
+      { label: 'Mumbai', href: '/centre-2' },
+      { label: 'Nagpur', href: '/centre-3' },
+      { label: 'Thane', href: '/centre-4' }
+
     ],
   },
   { label: 'Contact', href: '/contact' },
